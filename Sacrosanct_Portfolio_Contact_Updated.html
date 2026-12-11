@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sacrosanct — professional digital solutions in web development, AI automation, data analytics, document design and more.">
+<meta name="theme-color" content="#07152d">
+<title>SACROSANCT | Digital Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07152d;--panel:#0d2040;--panel2:#10284d;--blue:#2878ff;--cyan:#55d9ff;--white:#f7faff;--muted:#b4c2d8;--line:rgba(154,190,235,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--white);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,21,45,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font:800 1.35rem Manrope,sans-serif;letter-spacing:.04em}.brand span{color:var(--cyan)}
+.navlinks{display:flex;gap:24px;align-items:center;list-style:none;font-size:.9rem;color:var(--muted)}
+.navlinks a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px 12px;font-size:1.1rem}
+.hero{padding:92px 0 85px;background:radial-gradient(ellipse at 78% 38%,rgba(30,111,255,.27),transparent 40%),linear-gradient(135deg,#07152d,#0a1d3b)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px}
+.eyebrow{color:var(--cyan);font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.2}
+h1{font-size:clamp(2.7rem,6vw,4.8rem);margin:18px 0 22px;letter-spacing:-.045em}
+h1 span,.gradient{background:linear-gradient(90deg,#58dcff,#6e9cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:650px;color:var(--muted);font-size:1.08rem}
+.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:10px;font-weight:700;font-size:.94rem;transition:.2s;border:1px solid transparent}
+.btn:hover{transform:translateY(-3px)}
+.primary{background:linear-gradient(100deg,#1769f5,#168edb);color:white;box-shadow:0 10px 28px rgba(30,110,255,.2)}
+.outline{border-color:rgba(85,217,255,.55);color:var(--cyan)}
+.portrait-wrap{position:relative;max-width:390px;margin:auto}
+.portrait-wrap:before{content:"";position:absolute;inset:-13px;border:2px solid rgba(85,217,255,.75);border-radius:48% 48% 24px 24px;transform:rotate(3deg)}
+.portrait{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:48% 48% 22px 22px;border:5px solid rgba(255,255,255,.08);position:relative;box-shadow:0 25px 70px rgba(0,0,0,.35)}
+.photo-note{text-align:center;color:var(--muted);font-size:.8rem;margin-top:22px}
+section{padding:82px 0}
+.section-head{max-width:700px;margin-bottom:34px}
+.kicker{color:var(--cyan);font-size:.75rem;letter-spacing:.18em;font-weight:700;text-transform:uppercase}
+h2{font-size:clamp(2rem,4vw,2.8rem);margin:9px 0 12px;letter-spacing:-.03em}
+.section-head p,.muted{color:var(--muted)}
+.about-grid,.project-grid,.service-grid,.value-grid{display:grid;gap:18px}
+.about-grid{grid-template-columns:1.1fr .9fr}
+.card{background:linear-gradient(145deg,rgba(16,40,77,.95),rgba(10,29,57,.95));border:1px solid var(--line);border-radius:18px;padding:25px}
+.card p{color:var(--muted)}
+.card h3{font-size:1.15rem;margin-bottom:10px}
+.service-grid{grid-template-columns:repeat(3,1fr)}
+.service{min-height:190px;transition:.25s}
+.service:hover,.project:hover{transform:translateY(-5px);border-color:rgba(85,217,255,.55)}
+.icon{font-size:1.8rem;margin-bottom:12px}
+.service p,.project p{font-size:.94rem;color:var(--muted)}
+.project-grid{grid-template-columns:repeat(2,1fr)}
+.project{display:flex;flex-direction:column;min-height:220px}
+.project .project-tag{color:var(--cyan);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px}
+.project a{color:var(--cyan);font-weight:700;margin-top:auto;padding-top:18px}
+.skill-wrap{display:flex;flex-wrap:wrap;gap:11px}
+.skill{padding:10px 15px;border-radius:999px;background:#10284d;border:1px solid var(--line);color:#dceaff;font-size:.9rem}
+.value-grid{grid-template-columns:repeat(3,1fr)}
+.value{padding:20px;background:rgba(16,40,77,.7);border:1px solid var(--line);border-radius:14px}
+.value strong{display:block;margin-bottom:5px}
+.value p{color:var(--muted);font-size:.9rem}
+.contact{background:linear-gradient(135deg,#102c56,#0a4777);border:1px solid rgba(85,217,255,.25);border-radius:24px;padding:clamp(26px,5vw,52px)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
+.contact p{color:#d5e6fb}
+.contact-links{display:grid;gap:12px;margin-top:22px}
+.contact-links a{padding:12px 15px;background:rgba(4,17,37,.28);border:1px solid rgba(255,255,255,.13);border-radius:10px}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.2);background:#081b35;color:white;font:inherit}
+input::placeholder,textarea::placeholder{color:#9eafc6}
+textarea{min-height:110px;resize:vertical}
+form button{cursor:pointer}
+footer{padding:30px 0;color:var(--muted);text-align:center;border-top:1px solid var(--line);font-size:.88rem}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:15;background:#18bd70;color:#052414;font-weight:800;padding:13px 17px;border-radius:999px;box-shadow:0 8px 30px #0006}
+.small{font-size:.82rem;color:var(--muted);margin-top:12px}
+@media(max-width:800px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:65px 0}.portrait-wrap{max-width:300px;margin-top:15px}.service-grid{grid-template-columns:repeat(2,1fr)}.value-grid{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:75px;left:0;right:0;background:#091a34;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}}
+@media(max-width:520px){.service-grid,.project-grid{grid-template-columns:1fr}section{padding:64px 0}.lead{font-size:1rem}}
+</style>
+</head>
+<body>
+<header><nav class="container">
+<a class="brand" href="#home">SACRO<span>SANCT.</span></a>
+<button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+<ul class="navlinks" id="navlinks">
+<li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></header>
+
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+<div>
+<div class="eyebrow">Innovative · Reliable · Scalable</div>
+<h1>Ideas into <span>impactful</span> digital solutions.</h1>
+<p class="lead">I'm <strong>Onimago Ibrahim</strong>, known as <strong>Sacrosanct</strong> — a mathematics student, creative problem-solver and aspiring technology professional. I help people turn ideas into useful digital experiences.</p>
+<div class="actions"><a class="btn primary" href="#contact">💬 Hire / Contact Me</a><a class="btn outline" href="#projects">Explore My Work</a></div>
+<p class="small">Open to freelance projects, collaborations and internship opportunities.</p>
+</div>
+<div><div class="portrait-wrap"><img class="portrait" src="profile.webp" alt="Professional portrait of Onimago Ibrahim"></div><p class="photo-note">ONIMAGO IBRAHIM · SACROSANCT</p></div>
+</div></section>
+
+<section id="about"><div class="container">
+<div class="section-head"><div class="kicker">A little about me</div><h2>Curiosity meets <span class="gradient">problem-solving.</span></h2><p>I bring analytical thinking, creativity and a continuous-learning mindset to every project.</p></div>
+<div class="about-grid">
+<div class="card"><h3>👋 My story</h3><p>I'm an undergraduate of Pure and Applied Mathematics at the Federal University of Technology, Minna. My academic background strengthens the logical and analytical approach I bring to technology, digital work and real-world problem-solving.</p></div>
+<div class="card"><h3>🎯 My mission</h3><p>To make technology useful and accessible by creating thoughtful digital solutions, learning continuously and delivering work that helps individuals, students and businesses move forward.</p></div>
+</div></div></section>
+
+<section id="services"><div class="container">
+<div class="section-head"><div class="kicker">How I can help</div><h2>Services & <span class="gradient">solutions.</span></h2><p>Tell me what you need. Let's discuss the right scope, timeline and price before work begins.</p></div>
+<div class="service-grid">
+<div class="card service"><div class="icon">🌐</div><h3>Web Development</h3><p>Responsive portfolio websites, landing pages and practical web experiences.</p></div>
+<div class="card service"><div class="icon">🤖</div><h3>AI & Workflow Automation</h3><p>AI assistant concepts and workflow automation using modern digital tools.</p></div>
+<div class="card service"><div class="icon">📊</div><h3>Data & Analytics</h3><p>Data organization, spreadsheet support, analysis and clear visual presentation.</p></div>
+<div class="card service"><div class="icon">📄</div><h3>CV & Career Documents</h3><p>Professional CVs, resumes, cover letters and profile content.</p></div>
+<div class="card service"><div class="icon">📝</div><h3>Digital Forms</h3><p>Google Forms, registration forms, surveys and structured data collection.</p></div>
+<div class="card service"><div class="icon">🎨</div><h3>Creative & Document Design</h3><p>Photo editing, certificates, promotional graphics and document formatting.</p></div>
+<div class="card service"><div class="icon">🧮</div><h3>Mathematical Support</h3><p>Mathematical problem-solving, modelling exploration and learning resources.</p></div>
+<div class="card service"><div class="icon">⚙️</div><h3>Robotics, IoT & Innovation</h3><p>Exploration and learning projects around intelligent systems and automation.</p></div>
+<div class="card service"><div class="icon">💡</div><h3>Digital Guidance</h3><p>Practical help choosing and using digital tools for personal projects.</p></div>
+</div></div></section>
+
+<section id="projects"><div class="container">
+<div class="section-head"><div class="kicker">Selected work</div><h2>Projects I'm <span class="gradient">building.</span></h2><p>A growing collection of learning, experimentation and digital problem-solving.</p></div>
+<div class="project-grid">
+<div class="card project"><div class="project-tag">Education technology</div><h3>📚 Sacrosanct Mathematics Learning Hub</h3><p>An educational platform concept designed to make university mathematics easier to understand through learning resources, worked examples and an AI-powered mathematics tutor.</p><a href="https://sacrosanct-mathemati-hjwh.bolt.host" target="_blank" rel="noopener">Visit project ↗</a></div>
+<div class="card project"><div class="project-tag">AI & automation</div><h3>🤖 Sacrosanct AI</h3><p>An intelligent assistant concept exploring AI conversations, research, calculations and messaging-platform automation.</p><span class="small">Concept / development project</span></div>
+<div class="card project"><div class="project-tag">Personal branding</div><h3>💼 Sacrosanct Professional Portfolio</h3><p>This portfolio presents my services, skills, projects and professional journey in one place.</p><span class="small">Personal website</span></div>
+<div class="card project"><div class="project-tag">Mathematics & technology</div><h3>📈 Data and Mathematical Exploration</h3><p>Ongoing learning in mathematical modelling, analytical thinking, coding and data-driven problem-solving.</p><span class="small">Learning in progress</span></div>
+</div></div></section>
+
+<section id="skills"><div class="container">
+<div class="section-head"><div class="kicker">My toolkit</div><h2>Skills & <span class="gradient">interests.</span></h2><p>A combination of current digital skills and areas I'm actively developing.</p></div>
+<div class="skill-wrap">
+<span class="skill">HTML & CSS</span><span class="skill">Web Development</span><span class="skill">Prompt Engineering</span><span class="skill">AI Tools</span><span class="skill">n8n Automation</span><span class="skill">Google Forms</span><span class="skill">Mathematics</span><span class="skill">Data Analytics — learning</span><span class="skill">Python — learning</span><span class="skill">Document Design</span><span class="skill">Photo Editing</span><span class="skill">Robotics & IoT — exploring</span>
+</div></div></section>
+
+<section><div class="container">
+<div class="section-head"><div class="kicker">The experience</div><h2>Why work with <span class="gradient">Sacrosanct?</span></h2></div>
+<div class="value-grid">
+<div class="value"><strong>🤝 Clear communication</strong><p>We agree on the goal, scope and expectations before work starts.</p></div>
+<div class="value"><strong>🔍 Attention to detail</strong><p>I aim for thoughtful, organized and professional deliverables.</p></div>
+<div class="value"><strong>📈 Growth mindset</strong><p>I keep learning and improving to provide more useful solutions.</p></div>
+</div>
+<p class="small">Client reviews will appear here as genuine feedback is received. No testimonials are fabricated.</p>
+</div></section>
+
+<section id="contact"><div class="container">
+<div class="contact">
+<div class="contact-grid">
+<div><div class="kicker">Let's work together</div><h2>Have a project in mind?</h2><p>Share what you want to achieve. I'll get back to you so we can discuss the requirements, timeline and quotation.</p>
+<div class="contact-links">
+<a href="https://wa.me/2348103991673" target="_blank" rel="noopener">💬 WhatsApp: +234 810 399 1673</a>
+        <a href="https://t.me/onimagoib" target="_blank" rel="noopener">✈️ Telegram: @onimagoib</a>
+<a href="tel:+2349121015994">📞 Phone: 09121015994</a>
+<a href="mailto:Onimagoibraheem974@gmail.com">✉️ Onimagoibraheem974@gmail.com</a>
+<a href="https://www.linkedin.com/in/onimago-khalilullahi-ibraheem-245449400/" target="_blank" rel="noopener">🔗 LinkedIn profile</a>
+</div></div>
+<div><h3 style="margin-bottom:15px">Request a service</h3>
+<form id="serviceForm">
+<input id="clientName" name="name" placeholder="Your name" required>
+<input id="clientEmail" name="email" type="email" placeholder="Your email (optional)">
+<select id="serviceType" name="service" required><option value="">Select a service</option><option>Web Development</option><option>AI & Workflow Automation</option><option>Data & Analytics</option><option>CV / Resume / Cover Letter</option><option>Digital Forms</option><option>Creative & Document Design</option><option>Mathematical Support</option><option>Other / Not sure yet</option></select>
+<textarea id="projectDetails" name="details" placeholder="Briefly describe what you need..." required></textarea>
+<button class="btn primary" type="submit">Send request on WhatsApp ↗</button>
+</form><p class="small">This form opens WhatsApp with your message ready to send. It does not store your information on this website.</p>
+</div></div></div></div></section>
+</main>
+<footer><div class="container"><p>© <span id="year"></span> SACROSANCT · Onimago Ibrahim. All rights reserved.</p><p>Consistency + Persistency + Creativity = Impact. ✨</p></div></footer>
+<a class="float-wa" href="https://wa.me/2348103991673?text=Hello%20Sacrosanct%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">WhatsApp ↗</a>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+const menuBtn=document.getElementById("menuBtn"),navlinks=document.getElementById("navlinks");
+menuBtn.addEventListener("click",()=>navlinks.classList.toggle("open"));
+navlinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>navlinks.classList.remove("open")));
+document.getElementById("serviceForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const name=document.getElementById("clientName").value.trim();
+ const email=document.getElementById("clientEmail").value.trim()||"Not provided";
+ const service=document.getElementById("serviceType").value;
+ const details=document.getElementById("projectDetails").value.trim();
+ const message=`Hello Sacrosanct, I would like to make a service request.%0A%0AName: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email)}%0AService: ${encodeURIComponent(service)}%0ADetails: ${encodeURIComponent(details)}`;
+ window.open("https://wa.me/2348103991673?text="+message,"_blank");
+});
+</script>
+</body></html>
